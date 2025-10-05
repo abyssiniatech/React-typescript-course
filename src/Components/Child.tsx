@@ -1,10 +1,11 @@
 type ChildProps = {
  children: React.ReactNode,
+ count:number,
 }
-const Child =({children}: ChildProps) =>{
-   return(
+const Child =({children,count}: ChildProps) =>{
+    return(
      <>
-      <p>child components</p>
+      <p>child components : {count}</p>
       {children}
        </>
    )
