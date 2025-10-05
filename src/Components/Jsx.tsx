@@ -29,7 +29,7 @@ const stack = ["Frontend","Backend","Fullstack"]
             <li className="list-group-item">Next js</li>
             <h1>List of cities</h1>
             {city.map((citi)=>{
-              return <li className="list-group-item text-primary" key={citi}>{citi}</li>
+              return <li onClick={() => console.log(citi)} className="list-group-item text-primary" key={citi}>{citi}</li>
             })}
             <h2>List of Backend Technologies</h2>
             {backEnd.map((tech)=>{

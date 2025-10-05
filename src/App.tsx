@@ -1,14 +1,11 @@
-import Component from "./Components/Component"
-import Array from "./Components/Array"
-import Jsx from "./Components/Jsx"
-const App = () => {
-  return (
-    <div className="bg-gray-50  min-h-screen w-full ">
-        <Component />
-        <Array />
-        <Jsx />
-    </div>
-  )
+import Child from "./Components/Child"
+const App =()=>{
+    return(
+      <>
+      <Child>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Velit, ex iusto? Aperiam mollitia non ex ut, consectetur minima tempora voluptas doloribus veniam, officia, dolores eligendi repellat impedit recusandae modi esse.</p>
+      </Child>
+      </>
+    )
 }
-
 export default App
