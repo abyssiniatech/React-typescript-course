@@ -1,10 +1,15 @@
-import Conditional from "./Components/React/Conditional"
-import NavBar from './Components/React/Header';
+import React from 'react'
+import Increment from "./Components/Projects/Increment";
+import TodoApp from './Components/Projects/TodoApp';
+import Card from './Components/Projects/Card';
+import Footer from './Components/Projects/Footer';
 const App = () => {
   return (
-    <div>
-       <NavBar />
-       <Conditional />
+    <div className='bg-black'>
+        <Increment />
+        <TodoApp />
+        <Card />
+        <Footer />
     </div>
   )
 }
