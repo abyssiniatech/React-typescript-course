@@ -1,10 +1,10 @@
-import Module from "./Components/React/Module";
+import KepperApp from "./Components/Projects/kepperApp/Kepper-app";
 
 
 const App = () => {
   return (
     <div>
-      <Module />
+         <KepperApp />
     </div>
   )
 };
