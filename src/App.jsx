@@ -1,13 +1,10 @@
 // import KepperApp from "./Components/Projects/kepperApp/Kepper-app";
 
-import Card from "./Components/Projects/card/Card";
-
-
+import Practice from "./Components/React/Practice";
 const App = () => {
   return (
     <div>
-         {/* <KepperApp /> */}
-         <Card />
+           <Practice />
     </div>
   )
 };
