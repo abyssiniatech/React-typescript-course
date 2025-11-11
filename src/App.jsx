@@ -1,10 +1,11 @@
 // import KepperApp from "./Components/Projects/kepperApp/Kepper-app";
 
-import Practice from "./Components/React/Practice";
+import Es6 from "./Components/Practice/Es6";
+
 const App = () => {
   return (
     <div>
-           <Practice />
+           <Es6 />
     </div>
   )
 };
