@@ -4,7 +4,7 @@ const Es6 = ()=>{
              <div>
                    {
                     numbers.map((num,index) =>{
-                          return <p key={index}>{num}</p>
+                          return <p key={index} className="w-12 h-12  text-center rounded border-2">{num}</p>
                     })
                    }
              </div>
